@@ -1,21 +1,36 @@
 # Cody Peterson
 
-Depth psychologist and founder. Building tools that take classical depth psychology seriously.
+*Depth psychologist, entrepreneur, builder.*
 
-## What I'm building
+Building tools that take classical depth psychology seriously — Jung, the post-Jungians, Homer, Plato — and treat the tradition as a living research program rather than a museum.
 
-**[Seba Health](https://seba.health)** — AI-guided depth psychology. A curated knowledge graph over 500+ primary texts (Jung, post-Jungians, Homer, Plato) queried by Sebastian, a scholarly retrieval agent.
+---
 
-**[Cody Peterson](https://cody-peterson.com)** — personal entity hub. Writing, videos, publications.
+### What I'm building
 
-**[City Seamless Rain Gutter](https://cityseamless.com)** — Las Vegas rain gutter company. The trade behind the scholarship.
+**[→ Seba Health](https://seba.health)** &nbsp;·&nbsp; *AI-guided depth psychology*
+A curated knowledge graph across 500+ primary texts, queried by **Sebastian** — a scholarly retrieval agent. Free Q&A, paid scholar mode, citations traceable to the page.
 
-**[702 Alliance](https://702alliance.com)** — vetted local business network in the Las Vegas Valley.
+**[→ cody-peterson.com](https://cody-peterson.com)** &nbsp;·&nbsp; *Personal entity hub*
+Writing, videos, interviews, publications.
 
-## Writing
+**[→ City Seamless Rain Gutter](https://cityseamless.com)** &nbsp;·&nbsp; *Las Vegas, est. 2019*
+The trade behind the scholarship.
 
-Published in *Chiron* and *Jung Journal: Culture & Psyche*. B.S. Psychology, University of Utah. Accepted to M.A. Counseling, Adams State.
+**[→ 702 Alliance](https://702alliance.com)** &nbsp;·&nbsp; *Las Vegas Valley business network*
+Vetted local coalition with member verification.
 
-## Stack
+---
 
-Astro · Cloudflare · Python · WordPress · Claude
+### Writing
+
+Publications in *Chiron* and *Jung Journal: Culture & Psyche*.
+Psychology (B.S. in progress), University of Utah. Accepted M.A. Counseling, Adams State.
+
+### Stack
+
+Astro · Cloudflare · Python · WordPress · Claude · Obsidian
+
+---
+
+*Most repositories here are private — they power the public sites above. For conversation: [seba.health](https://seba.health).*
