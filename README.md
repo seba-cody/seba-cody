@@ -120,7 +120,7 @@ How peoples have understood healing, ritual, the body and the soul. Same rule: e
 
 #### City Seamless
 
-[City Seamless Rain Gutter](https://cityseamless.com/), Las Vegas, since 2019, plus [patio covers](https://cityseamlesspatiocovers.com/) and [roofing](https://cityseamlessroofing.com/). I still handle the sales.
+[City Seamless Rain Gutter](https://cityseamless.com/), Las Vegas, since 2019, plus [patio covers](https://cityseamlesspatiocovers.com/) and [roofing](https://cityseamlessroofing.com/). I built all three sites, and I still handle the sales.
 
 <table>
 <tr>
@@ -188,10 +188,10 @@ A free, hand-vetted network of locally owned businesses across the Las Vegas Val
 </td>
 <td width="50%" valign="top">
 
-**Websites**<br>
+**Websites I built**<br>
 <sub>Astro · Cloudflare Pages · WordPress</sub>
 
-[cody-peterson.com](https://www.cody-peterson.com/) ([source](https://github.com/seba-cody/cody-peterson)) · [Las Vegas Appraisal Co.](https://lvappraisalco.com/) ([source](https://github.com/seba-cody/lv-appraisal)) · [Q Wellness & Family Chiropractic](https://qwellnesscenters.com/) · [Red Carpet Mobile Notary & Apostille](https://www.redcarpetnotaryvegas.com/)
+[City Seamless Rain Gutter](https://cityseamless.com/) · [City Seamless Patio Covers](https://cityseamlesspatiocovers.com/) · [City Seamless Roofing](https://cityseamlessroofing.com/) · [702 Alliance](https://702alliance.com/) · [cody-peterson.com](https://www.cody-peterson.com/) ([source](https://github.com/seba-cody/cody-peterson)) · [Las Vegas Appraisal Co.](https://lvappraisalco.com/) ([source](https://github.com/seba-cody/lv-appraisal)) · [Q Wellness & Family Chiropractic](https://qwellnesscenters.com/) · [Red Carpet Mobile Notary & Apostille](https://www.redcarpetnotaryvegas.com/)
 
 </td>
 </tr>
